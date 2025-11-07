@@ -1,0 +1,32 @@
+
+        body {
+            background-color:lightseagreen;
+            color: #212529;
+        }
+
+        
+        .navbar-brand {
+            font-weight: 700;
+            color: #007bff !important;
+        }
+
+        .hero-section {
+            background:lightseagreen;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .card-project:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s;
+        }
+
+        .footer {
+            background-color:lightseagreen;
+            color: white;
+            padding: 40px 0;
+        }
